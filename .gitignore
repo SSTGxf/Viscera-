@@ -1,0 +1,43 @@
+# Operating systems / editors
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# C++ and build outputs
+build/
+out/
+bin/
+obj/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.so
+
+# Game engine generated files
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+.vsconfig
+.godot/
+.import/
+
+# Logs and profiling outputs
+*.log
+*.tmp
+*.trace
+coverage/
+benchmarks/results/
+.env
+.env.*
+!.env.example
