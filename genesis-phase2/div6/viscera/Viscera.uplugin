@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 2,
+  "VersionName": "0.2.0-genesis-phase2",
+  "EngineVersion": "5.9.0",
+  "FriendlyName": "Viscera",
+  "Description": "Modular fictional character state for games: regional impairment, abstract stress and fatigue meters, snapshot deltas, serialization. Gameplay simulation only; no medical claims, diagnosis, or treatment modeling. Phase II: source architecture, not engine-compiled (UE 5.9 SDK unavailable in build environment).",
+  "Category": "Gameplay",
+  "CreatedBy": "Genesis Phase II Division VI",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "SupportedTargetPlatforms": ["Win64", "Mac", "Linux", "IOS"],
+  "Modules": [
+    { "Name": "Viscera", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "VisceraEditor", "Type": "Editor", "LoadingPhase": "Default" }
+  ]
+}

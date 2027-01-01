@@ -1,0 +1,1 @@
+{"fatigue":0.1,"id":"synthetic-1","regions":{"head":{"impairment":0.0,"integrity":1.0},"left_arm":{"impairment":0.0,"integrity":1.0},"left_leg":{"impairment":0.6,"integrity":0.4},"right_arm":{"impairment":0.5,"integrity":0.5},"right_leg":{"impairment":0.0,"integrity":1.0},"torso":{"impairment":0.1,"integrity":0.9}},"schema":1,"stress":0.21,"tick":42}
